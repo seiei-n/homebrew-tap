@@ -1,6 +1,6 @@
 cask "kiriterm" do
-  version "0.1.0"
-  sha256 "8f07e1d0e42dff49e1f7e5aa9fcf81d6a2360967055f083ff8bdc9a0cbd6332f"
+  version "0.2.0"
+  sha256 "6f1125e7c46f81804da5ade68bac6c1f715de36094b96e0d7e9e8a19a6ecc553"
 
   url "https://github.com/seiei-n/kiriterm/releases/download/v#{version}/KiriTerm-#{version}-macos-arm64.dmg"
   name "KiriTerm"
